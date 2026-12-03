@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: CC-BY-SA-4.0
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 name: context7
 description: "Use when looking up library documentation, API references, framework patterns, or code examples for ANY library (React, Next.js, Vue, Django, Laravel, etc.) and the Context7 MCP server is unavailable or not configured. Fetches the same current docs directly via the Context7 REST API as a fallback. Triggers on: how to use library, API docs, framework pattern, import usage, library example."
 license: "(MIT AND CC-BY-SA-4.0)"
@@ -8,7 +8,7 @@ compatibility: "Requires curl 7.55 or later, jq."
 metadata:
   version: "1.7.3"
   repository: "https://github.com/netresearch/context7-skill"
-  author: "Netresearch DTT GmbH"
+  author: "Lufox Digital GmbH"
 allowed-tools:
   - "Bash(${CLAUDE_SKILL_DIR}/scripts/context7.sh:*)"
   - "Bash(bash ${CLAUDE_SKILL_DIR}/scripts/context7.sh:*)"

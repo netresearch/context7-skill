@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # tests/check-plugin-version.sh — behavioural tests for
 # Build/Scripts/check-plugin-version.sh, which the pre-push hook runs.
