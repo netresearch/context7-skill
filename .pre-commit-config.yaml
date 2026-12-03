@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Pre-commit hooks — embodies the CI/Hook Parity Principle for this repo.
 #
@@ -30,7 +30,7 @@ repos:
         args: [--allow-multiple-documents]
 
   - repo: https://github.com/netresearch/skill-repo-skill
-    rev: v3.3.0
+    rev: v4.5.0
     hooks:
       - id: validate-skill
       - id: check-version-parity
