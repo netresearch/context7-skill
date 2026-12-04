@@ -20,7 +20,7 @@
         "ai-agent-skill": "skills/context7/SKILL.md"
     },
     "support": {
-        "issues": "https://github.com/netresearch/context7-skill/issues",
-        "source": "https://github.com/netresearch/context7-skill"
+        "issues": "https://github.com/lufox-digital/context7-skill/issues",
+        "source": "https://github.com/lufox-digital/context7-skill"
     }
 }
