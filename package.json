@@ -5,13 +5,13 @@
   "description": "Lufox AI skill for fetching up-to-date API docs and framework patterns via Context7.",
   "license": "(MIT AND CC-BY-SA-4.0)",
   "author": "Lufox Digital GmbH (https://www.lufox.de/)",
-  "homepage": "https://github.com/netresearch/context7-skill",
+  "homepage": "https://github.com/lufox-digital/context7-skill",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/netresearch/context7-skill.git"
+    "url": "git+https://github.com/lufox-digital/context7-skill.git"
   },
   "bugs": {
-    "url": "https://github.com/netresearch/context7-skill/issues"
+    "url": "https://github.com/lufox-digital/context7-skill/issues"
   },
   "keywords": [
     "ai-agent-skill",

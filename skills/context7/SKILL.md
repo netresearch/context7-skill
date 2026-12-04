@@ -7,7 +7,7 @@ license: "(MIT AND CC-BY-SA-4.0)"
 compatibility: "Requires curl 7.55 or later, jq."
 metadata:
   version: "1.7.3"
-  repository: "https://github.com/netresearch/context7-skill"
+  repository: "https://github.com/lufox-digital/context7-skill"
   author: "Lufox Digital GmbH"
 allowed-tools:
   - "Bash(${CLAUDE_SKILL_DIR}/scripts/context7.sh:*)"
@@ -92,4 +92,4 @@ export CONTEXT7_API_KEY="your-api-key"
 
 ---
 
-> **Contributing:** <https://github.com/netresearch/context7-skill>
+> **Contributing:** <https://github.com/lufox-digital/context7-skill>
