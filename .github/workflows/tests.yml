@@ -18,7 +18,7 @@ permissions: {}
 
 jobs:
   tests:
-    uses: netresearch/skill-repo-skill/.github/workflows/tests.yml@main
+    uses: lufox-digital/skill-repo-skill/.github/workflows/tests.yml@main
     permissions:
       contents: read
     with:
